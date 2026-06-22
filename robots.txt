@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://airlinesbookingserviceagency.vercel.app/sitemap.xml
