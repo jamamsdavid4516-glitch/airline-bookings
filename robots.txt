@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://airlinesbookingserviceagency.vercel.app/sitemap.xml
+Sitemap: https://jamamsdavid4516-glitch.github.io/airline-bookings/sitemap.xml
+
